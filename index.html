@@ -1,100 +1,52 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HopDisk | System Data Repair for macOS</title>
-  <meta name="description" content="HopDisk helps find macOS System Data storage mismatches, separates safe cleanup candidates, and moves explicitly selected items to Trash.">
-  <link rel="stylesheet" href="assets/site.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>HopDisk</title>
+<meta name="description" content="Analyze actual Mac storage usage and safely review items you can clean up.">
+<link rel="icon" href="assets/img/icon.webp">
+<link rel="stylesheet" href="assets/kit.css">
+<link rel="stylesheet" href="assets/theme.css">
+<script src="assets/site.js"></script>
+<script src="assets/kit.js"></script>
 </head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="HopDisk home">
-      <span class="brand-mark">HD</span>
-      <span>HopDisk</span>
-    </a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="https://github.com/Facta-Leopard/HopDisk">GitHub</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">macOS storage utility</p>
-        <h1>Find what makes System Data look wrong.</h1>
-        <p class="lead">
-          HopDisk helps identify storage mismatches, separates safe cleanup candidates from protected data,
-          and keeps every cleanup action under your control.
-        </p>
-        <div class="actions">
-          <a class="button primary" href="support.html">Get Support</a>
-          <a class="button secondary" href="privacy.html">Read Privacy Policy</a>
-        </div>
-      </div>
-      <div class="hero-panel" aria-label="HopDisk safety summary">
-        <div class="metric">
-          <span class="metric-label">Cleanup</span>
-          <strong>Trash only</strong>
-        </div>
-        <div class="metric">
-          <span class="metric-label">Data handling</span>
-          <strong>Local on your Mac</strong>
-        </div>
-        <div class="metric">
-          <span class="metric-label">System access</span>
-          <strong>User-selected folders</strong>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-heading">
-        <p class="eyebrow">What it does</p>
-        <h2>Designed for cautious storage repair.</h2>
-      </div>
-      <div class="feature-grid">
-        <article class="feature">
-          <h3>Detect storage mismatches</h3>
-          <p>Compare macOS storage labels, Finder metadata, APFS accounting behavior, and directly scanned file usage.</p>
-        </article>
-        <article class="feature">
-          <h3>Separate safe cleanup</h3>
-          <p>Low-risk caches and logs stay separate from app data, virtual machines, creative projects, and system-managed metadata.</p>
-        </article>
-        <article class="feature">
-          <h3>Keep destructive actions out</h3>
-          <p>HopDisk does not use root privileges, privileged helpers, background daemons, or permanent deletion.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="eyebrow">Review-ready links</p>
-        <h2>Support and privacy pages for App Store review.</h2>
-      </div>
-      <div class="link-list">
-        <a href="support.html">
-          <span>Support</span>
-          <small>Troubleshooting, reporting issues, and safe cleanup guidance</small>
-        </a>
-        <a href="privacy.html">
-          <span>Privacy Policy</span>
-          <small>Local processing, data handling, permissions, and retention</small>
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <span>© 2026 Facta-Leopard. HopDisk.</span>
-    <span class="footer-links">
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-    </span>
-  </footer>
+<body data-page="home">
+<div id="lg-nav"></div>
+<main id="top">
+<section class="app-hero"><div class="wrap">
+<img class="app-icon" src="assets/img/icon.webp" alt="HopDisk" width="128" height="128">
+<div data-l="en"><h1 class="h-hero">HopDisk</h1><p class="lead">Analyze actual Mac storage usage and safely review items you can clean up.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/hopdisk/id6782226580">App Store</a><a class="gbtn" href="support.html">Support</a></div><p class="plat">Mac · macOS storage utility</p></div>
+<div data-l="ko"><h1 class="h-hero">HopDisk</h1><p class="lead">Mac 저장공간의 실제 사용량을 분석하고 정리할 항목을 안전하게 검토합니다.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/hopdisk/id6782226580">App Store</a><a class="gbtn" href="support.html">지원</a></div><p class="plat">Mac · macOS 저장 공간 유틸리티</p></div>
+<div data-l="fr"><h1 class="h-hero">HopDisk</h1><p class="lead">Analyse l’utilisation réelle du stockage de votre Mac et permet d’examiner en toute sécurité les éléments pouvant être nettoyés.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/hopdisk/id6782226580">App Store</a><a class="gbtn" href="support.html">Assistance</a></div><p class="plat">Mac · Utilitaire de stockage pour macOS</p></div>
+<div data-l="es"><h1 class="h-hero">HopDisk</h1><p class="lead">Analiza el uso real del almacenamiento del Mac y revisa de forma segura qué elementos puedes limpiar.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/hopdisk/id6782226580">App Store</a><a class="gbtn" href="support.html">Soporte</a></div><p class="plat">Mac · Utilidad de almacenamiento para macOS</p></div>
+<div data-l="de"><h1 class="h-hero">HopDisk</h1><p class="lead">Analysiert die tatsächliche Speichernutzung deines Mac und hilft, aufräumbare Elemente sicher zu prüfen.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/hopdisk/id6782226580">App Store</a><a class="gbtn" href="support.html">Support</a></div><p class="plat">Mac · Speicher-Dienstprogramm für macOS</p></div>
+<div data-l="ja"><h1 class="h-hero">HopDisk</h1><p class="lead">Macストレージの実際の使用量を分析し、安全に整理できる項目を確認します。</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/hopdisk/id6782226580">App Store</a><a class="gbtn" href="support.html">サポート</a></div><p class="plat">Mac · macOS ストレージユーティリティ</p></div>
+<div data-l="zh-Hans"><h1 class="h-hero">HopDisk</h1><p class="lead">分析 Mac 存储空间的实际使用量，并安全检查可清理的项目。</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/hopdisk/id6782226580">App Store</a><a class="gbtn" href="support.html">支持</a></div><p class="plat">Mac · macOS 存储工具</p></div>
+<div data-l="zh-Hant"><h1 class="h-hero">HopDisk</h1><p class="lead">分析 Mac 儲存空間的實際使用量，並安全檢查可清理的項目。</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/hopdisk/id6782226580">App Store</a><a class="gbtn" href="support.html">支援</a></div><p class="plat">Mac · macOS 儲存空間工具</p></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<div data-l="en"><h2 class="h-l center">Find what makes System Data look wrong.</h2><p class="sec-sub">HopDisk helps identify storage mismatches, separates safe cleanup candidates from protected data, and keeps every cleanup action under your control.</p><div class="gcard feat"><div><h3>Detect storage mismatches</h3><p>Compare macOS storage labels, Finder metadata, APFS accounting behavior, and directly scanned file usage.</p></div><div><h3>Separate safe cleanup</h3><p>Low-risk caches and logs stay separate from app data, virtual machines, creative projects, and system-managed metadata.</p></div><div><h3>Explain every item</h3><p>Item details show whether something is system-related, an app container, a virtual machine, a build artifact, a package cache or a personal file.</p></div><div><h3>Keep destructive actions out</h3><p>HopDisk does not use root privileges, privileged helpers, background daemons, or permanent deletion.</p></div></div></div>
+<div data-l="ko"><h2 class="h-l center">시스템 데이터가 이상해 보이는 이유를 찾습니다.</h2><p class="sec-sub">HopDisk는 저장 공간 표시 차이를 찾아내고, 안전한 정리 후보와 보호해야 할 데이터를 나누며, 모든 정리를 사용자가 직접 결정하게 합니다.</p><div class="gcard feat"><div><h3>저장 공간 차이 찾기</h3><p>macOS 저장 공간 표시, Finder 메타데이터, APFS 계산 방식, 직접 스캔한 파일 사용량을 비교합니다.</p></div><div><h3>안전한 정리 구분</h3><p>위험이 낮은 캐시와 로그를 앱 데이터, 가상 머신, 창작 프로젝트, 시스템 관리 메타데이터와 따로 보여줍니다.</p></div><div><h3>항목마다 설명</h3><p>세부 정보에서 시스템 관련 항목인지, 앱 컨테이너·가상 머신·빌드 산출물·패키지 캐시·개인 파일인지 알려줍니다.</p></div><div><h3>위험한 작업은 하지 않음</h3><p>HopDisk는 루트 권한, 권한 상승 헬퍼, 백그라운드 데몬, 영구 삭제를 쓰지 않습니다.</p></div></div></div>
+<div data-l="fr"><h2 class="h-l center">Découvrez pourquoi les données système semblent fausses.</h2><p class="sec-sub">HopDisk aide à repérer les écarts de stockage, sépare les candidats sûrs au nettoyage des données protégées et vous laisse le contrôle de chaque nettoyage.</p><div class="gcard feat"><div><h3>Détecter les écarts de stockage</h3><p>Compare les indications de stockage de macOS, les métadonnées du Finder, le calcul APFS et l’utilisation réelle des fichiers analysés.</p></div><div><h3>Séparer le nettoyage sûr</h3><p>Les caches et journaux à faible risque restent séparés des données d’apps, machines virtuelles, projets créatifs et métadonnées gérées par le système.</p></div><div><h3>Chaque élément expliqué</h3><p>Les détails indiquent si un élément est lié au système, ou s’il s’agit d’un conteneur d’app, d’une machine virtuelle, d’un produit de compilation, d’un cache de paquet ou d’un fichier personnel.</p></div><div><h3>Aucune action destructrice</h3><p>HopDisk n’utilise ni privilèges root, ni assistant privilégié, ni démon en arrière-plan, ni suppression définitive.</p></div></div></div>
+<div data-l="es"><h2 class="h-l center">Descubre por qué Datos del sistema no cuadra.</h2><p class="sec-sub">HopDisk te ayuda a identificar diferencias de almacenamiento, separa los candidatos seguros de los datos protegidos y deja cada limpieza bajo tu control.</p><div class="gcard feat"><div><h3>Detecta diferencias de almacenamiento</h3><p>Compara las etiquetas de almacenamiento de macOS, los metadatos de Finder, el cálculo de APFS y el uso real de los archivos analizados.</p></div><div><h3>Separa la limpieza segura</h3><p>Las cachés y registros de bajo riesgo se muestran aparte de los datos de apps, máquinas virtuales, proyectos creativos y metadatos gestionados por el sistema.</p></div><div><h3>Explica cada elemento</h3><p>Los detalles indican si algo pertenece al sistema o es un contenedor de app, una máquina virtual, un producto de compilación, una caché de paquete o un archivo personal.</p></div><div><h3>Sin acciones destructivas</h3><p>HopDisk no usa privilegios root, asistentes privilegiados, demonios en segundo plano ni eliminación permanente.</p></div></div></div>
+<div data-l="de"><h2 class="h-l center">Finde heraus, warum Systemdaten falsch wirken.</h2><p class="sec-sub">HopDisk hilft, Abweichungen bei der Speicheranzeige zu finden, trennt sichere Bereinigungskandidaten von geschützten Daten und lässt jede Bereinigung in deiner Hand.</p><div class="gcard feat"><div><h3>Speicherabweichungen erkennen</h3><p>Vergleicht macOS-Speicherangaben, Finder-Metadaten, die APFS-Berechnung und die direkt gescannte Dateinutzung.</p></div><div><h3>Sichere Bereinigung trennen</h3><p>Risikoarme Caches und Protokolle bleiben getrennt von App-Daten, virtuellen Maschinen, kreativen Projekten und systemverwalteten Metadaten.</p></div><div><h3>Jedes Element erklärt</h3><p>Die Details zeigen, ob etwas systembezogen ist oder ein App-Container, eine virtuelle Maschine, ein Build-Produkt, ein Paket-Cache oder eine persönliche Datei.</p></div><div><h3>Keine riskanten Aktionen</h3><p>HopDisk nutzt keine Root-Rechte, privilegierten Hilfsprogramme, Hintergrund-Daemons und kein endgültiges Löschen.</p></div></div></div>
+<div data-l="ja"><h2 class="h-l center">システムデータが大きく見える理由を見つけます。</h2><p class="sec-sub">HopDisk はストレージ表示のずれを見つけ、安全に整理できる候補と保護すべきデータを分け、すべてのクリーンアップをあなたの判断に委ねます。</p><div class="gcard feat"><div><h3>ストレージのずれを検出</h3><p>macOS のストレージ表示、Finder のメタデータ、APFS の計算方法、実際にスキャンしたファイル使用量を比較します。</p></div><div><h3>安全な整理を区別</h3><p>リスクの低いキャッシュやログを、アプリデータ、仮想マシン、制作プロジェクト、システム管理メタデータと分けて表示します。</p></div><div><h3>項目ごとに説明</h3><p>詳細画面で、システム関連か、アプリコンテナ・仮想マシン・ビルド生成物・パッケージキャッシュ・個人ファイルかを示します。</p></div><div><h3>破壊的な操作はしない</h3><p>HopDisk は root 権限、特権ヘルパー、バックグラウンドデーモン、完全削除を使いません。</p></div></div></div>
+<div data-l="zh-Hans"><h2 class="h-l center">找出系统数据看起来不对劲的原因。</h2><p class="sec-sub">HopDisk 帮你找出存储显示不一致的地方，把安全的清理候选项与受保护的数据分开，并让每一次清理都由你决定。</p><div class="gcard feat"><div><h3>检测存储差异</h3><p>对比 macOS 存储标签、Finder 元数据、APFS 统计方式和直接扫描得到的文件用量。</p></div><div><h3>区分安全清理</h3><p>低风险的缓存和日志与 App 数据、虚拟机、创作项目和系统管理的元数据分开显示。</p></div><div><h3>逐项说明</h3><p>项目详情会说明它是否与系统相关，是 App 容器、虚拟机、构建产物、包缓存还是个人文件。</p></div><div><h3>不做破坏性操作</h3><p>HopDisk 不使用 root 权限、特权辅助工具、后台守护进程，也不会永久删除。</p></div></div></div>
+<div data-l="zh-Hant"><h2 class="h-l center">找出系統資料看起來不對勁的原因。</h2><p class="sec-sub">HopDisk 幫你找出儲存空間顯示不一致之處，把安全的清理候選項與受保護的資料分開，並讓每一次清理都由你決定。</p><div class="gcard feat"><div><h3>偵測儲存差異</h3><p>比對 macOS 儲存標籤、Finder 中繼資料、APFS 計算方式與直接掃描的檔案用量。</p></div><div><h3>區分安全清理</h3><p>低風險的快取與記錄和 App 資料、虛擬機、創作專案及系統管理的中繼資料分開顯示。</p></div><div><h3>逐項說明</h3><p>項目詳細資料會說明它是否與系統相關，是 App 容器、虛擬機、建置產物、套件快取還是個人檔案。</p></div><div><h3>不做破壞性操作</h3><p>HopDisk 不使用 root 權限、特權輔助工具、背景常駐程式，也不會永久刪除。</p></div></div></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<div data-l="en"><h2 class="h-l center">Safe by design.</h2><p class="sec-sub">Every cleanup stays on your Mac and can be undone.</p><div class="gcard facts"><div class="row"><strong>Cleanup</strong><span>Trash only</span></div><div class="row"><strong>Trash</strong><span>Never emptied automatically</span></div><div class="row"><strong>Data handling</strong><span>Local on your Mac</span></div><div class="row"><strong>System access</strong><span>User-selected folders</span></div></div><p class="sec-more"><a class="lnk" href="support.html">Support</a> · <a class="lnk" href="privacy.html">Privacy Policy</a></p></div>
+<div data-l="ko"><h2 class="h-l center">처음부터 안전하게.</h2><p class="sec-sub">모든 정리는 Mac 안에서, 되돌릴 수 있게 이뤄집니다.</p><div class="gcard facts"><div class="row"><strong>정리 방식</strong><span>휴지통으로만 이동</span></div><div class="row"><strong>휴지통</strong><span>자동으로 비우지 않음</span></div><div class="row"><strong>데이터 처리</strong><span>Mac에서 로컬로</span></div><div class="row"><strong>시스템 접근</strong><span>사용자가 고른 폴더만</span></div></div><p class="sec-more"><a class="lnk" href="support.html">지원</a> · <a class="lnk" href="privacy.html">개인정보 처리방침</a></p></div>
+<div data-l="fr"><h2 class="h-l center">Prudent par conception.</h2><p class="sec-sub">Chaque nettoyage reste sur votre Mac et peut être annulé.</p><div class="gcard facts"><div class="row"><strong>Nettoyage</strong><span>Corbeille uniquement</span></div><div class="row"><strong>Corbeille</strong><span>Jamais vidée automatiquement</span></div><div class="row"><strong>Données</strong><span>Traitées localement sur votre Mac</span></div><div class="row"><strong>Accès système</strong><span>Dossiers choisis uniquement</span></div></div><p class="sec-more"><a class="lnk" href="support.html">Assistance</a> · <a class="lnk" href="privacy.html">Politique de confidentialité</a></p></div>
+<div data-l="es"><h2 class="h-l center">Seguro desde el diseño.</h2><p class="sec-sub">Cada limpieza ocurre en tu Mac y se puede deshacer.</p><div class="gcard facts"><div class="row"><strong>Limpieza</strong><span>Solo a la papelera</span></div><div class="row"><strong>Papelera</strong><span>Nunca se vacía sola</span></div><div class="row"><strong>Datos</strong><span>Locales en tu Mac</span></div><div class="row"><strong>Acceso al sistema</strong><span>Solo carpetas que eliges</span></div></div><p class="sec-more"><a class="lnk" href="support.html">Soporte</a> · <a class="lnk" href="privacy.html">Política de privacidad</a></p></div>
+<div data-l="de"><h2 class="h-l center">Von Grund auf vorsichtig.</h2><p class="sec-sub">Jede Bereinigung bleibt auf deinem Mac und lässt sich rückgängig machen.</p><div class="gcard facts"><div class="row"><strong>Bereinigung</strong><span>Nur Papierkorb</span></div><div class="row"><strong>Papierkorb</strong><span>Wird nie automatisch geleert</span></div><div class="row"><strong>Datenverarbeitung</strong><span>Lokal auf deinem Mac</span></div><div class="row"><strong>Systemzugriff</strong><span>Nur ausgewählte Ordner</span></div></div><p class="sec-more"><a class="lnk" href="support.html">Support</a> · <a class="lnk" href="privacy.html">Datenschutzerklärung</a></p></div>
+<div data-l="ja"><h2 class="h-l center">安全を前提に設計。</h2><p class="sec-sub">クリーンアップはすべて Mac 内で、元に戻せる形で行われます。</p><div class="gcard facts"><div class="row"><strong>クリーンアップ</strong><span>ゴミ箱へ移動のみ</span></div><div class="row"><strong>ゴミ箱</strong><span>自動では空にしない</span></div><div class="row"><strong>データの扱い</strong><span>Mac 内でローカル処理</span></div><div class="row"><strong>システムへのアクセス</strong><span>選んだフォルダのみ</span></div></div><p class="sec-more"><a class="lnk" href="support.html">サポート</a> · <a class="lnk" href="privacy.html">プライバシーポリシー</a></p></div>
+<div data-l="zh-Hans"><h2 class="h-l center">安全为先。</h2><p class="sec-sub">每次清理都在你的 Mac 上进行，并且可以撤销。</p><div class="gcard facts"><div class="row"><strong>清理方式</strong><span>仅移到废纸篓</span></div><div class="row"><strong>废纸篓</strong><span>从不自动清空</span></div><div class="row"><strong>数据处理</strong><span>在 Mac 本机</span></div><div class="row"><strong>系统访问</strong><span>仅限你选择的文件夹</span></div></div><p class="sec-more"><a class="lnk" href="support.html">支持</a> · <a class="lnk" href="privacy.html">隐私政策</a></p></div>
+<div data-l="zh-Hant"><h2 class="h-l center">安全為先。</h2><p class="sec-sub">每次清理都在你的 Mac 上進行，而且可以復原。</p><div class="gcard facts"><div class="row"><strong>清理方式</strong><span>僅移到垃圾桶</span></div><div class="row"><strong>垃圾桶</strong><span>從不自動清空</span></div><div class="row"><strong>資料處理</strong><span>在 Mac 本機</span></div><div class="row"><strong>系統存取</strong><span>僅限你選取的資料夾</span></div></div><p class="sec-more"><a class="lnk" href="support.html">支援</a> · <a class="lnk" href="privacy.html">隱私權政策</a></p></div>
+</div></section>
+</main>
+<div id="lg-foot"></div>
 </body>
 </html>
